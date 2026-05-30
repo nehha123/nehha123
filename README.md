@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Neha Tom 👋
 
-<!--
-**nehha123/nehha123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Information Technology graduate passionate about Embedded Systems and Software Development
 
-Here are some ideas to get you started:
+🔧 Strong foundation in C/C++, Data Structures, Operating Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⚙️ Interested in Embedded Software, Firmware Development, RTOS, and Microcontroller-based Systems
+
+🚦 Built a Traffic Light Controller simulation using Finite State Machines in C
+
+🔒 Developed security testing tools and backend applications focused on reliability and performance
+
+📫 Reach me at: nehatoms4u@gmail.com
